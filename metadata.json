@@ -1,0 +1,6 @@
+{
+  "name": "CampusCause",
+  "description": "Where student dreams find support. A transparent student crowdfunding ecosystem connecting verified students with donors, alumni, and institutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
